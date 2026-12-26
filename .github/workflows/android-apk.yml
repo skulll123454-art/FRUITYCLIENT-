@@ -29,11 +29,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android NDK
-        run: sdkmanager "ndk;27.3.13750724" "cmake;3.22.1"
+      - name: Install Android NDK and CMake
+        run: yes | sdkmanager --licenses >/dev/null && sdkmanager "ndk;27.3.13750724" "cmake;3.22.1"
 
       - name: Create build-only Firebase config
         run: |
