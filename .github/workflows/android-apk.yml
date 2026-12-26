@@ -9,7 +9,7 @@ on:
       - 'gradle/**'
       - '*.gradle'
       - 'gradle.properties'
-      - '.github/workflows/android-apk.yml'
+      - '.github/workflows/**'
 
 permissions:
   contents: read
