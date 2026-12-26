@@ -88,7 +88,7 @@
                     android:layout_height="44dp"
                     android:layout_gravity="center"
                     android:contentDescription="@null"
-                    android:src="@drawable/cs_logo" />
+                    android:src="@drawable/fruityclient_icon" />
             </FrameLayout>
 
             <TextView
@@ -192,70 +192,7 @@
                 android:orientation="vertical"
                 android:paddingBottom="12dp">
 
-                <!-- 01 TEAM -->
-                <LinearLayout style="@style/AbSectionHead">
-                    <TextView style="@style/AbIndex" android:text="01" />
-                    <TextView android:id="@+id/about_credits_heading" style="@style/AbSectionTitle" android:text="Team" />
-                    <View style="@style/AbRule" />
-                    <TextView style="@style/AbSectionMeta" android:text="CRAFT STUDIO" />
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:baselineAligned="false"
-                    android:orientation="horizontal">
-
-                    <LinearLayout style="@style/AbTeamTile" android:layout_marginEnd="5dp">
-                        <FrameLayout style="@style/AbAvatarRing">
-                            <net.kdt.pojavlaunch.ui.AvatarView style="@style/AbAvatar" android:src="@drawable/cs_team_rohit" />
-                        </FrameLayout>
-                        <LinearLayout style="@style/AbTeamTextCol">
-                            <TextView style="@style/AbTeamName" android:text="ROHIT_45" />
-                            <TextView style="@style/AbTeamRole" android:text="LEAD DEVELOPER" />
-                        </LinearLayout>
-                    </LinearLayout>
-
-                    <LinearLayout style="@style/AbTeamTile" android:layout_marginStart="5dp">
-                        <FrameLayout style="@style/AbAvatarRing">
-                            <net.kdt.pojavlaunch.ui.AvatarView style="@style/AbAvatar" android:src="@drawable/cs_team_notdanger" />
-                        </FrameLayout>
-                        <LinearLayout style="@style/AbTeamTextCol">
-                            <TextView style="@style/AbTeamName" android:text="NOT DANGER" />
-                            <TextView style="@style/AbTeamRole" android:text="FOUNDER" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:baselineAligned="false"
-                    android:orientation="horizontal">
-
-                    <LinearLayout style="@style/AbTeamTile" android:layout_marginEnd="5dp">
-                        <FrameLayout style="@style/AbAvatarRing">
-                            <net.kdt.pojavlaunch.ui.AvatarView style="@style/AbAvatar" android:src="@drawable/cs_team_mineradi" />
-                        </FrameLayout>
-                        <LinearLayout style="@style/AbTeamTextCol">
-                            <TextView style="@style/AbTeamName" android:text="MINER_ADI" />
-                            <TextView style="@style/AbTeamRole" android:text="FOUNDER" />
-                        </LinearLayout>
-                    </LinearLayout>
-
-                    <LinearLayout style="@style/AbTeamTile" android:layout_marginStart="5dp">
-                        <FrameLayout style="@style/AbAvatarRing">
-                            <net.kdt.pojavlaunch.ui.AvatarView style="@style/AbAvatar" android:src="@drawable/cs_team_ender" />
-                        </FrameLayout>
-                        <LinearLayout style="@style/AbTeamTextCol">
-                            <TextView style="@style/AbTeamName" android:text="ENDER" />
-                            <TextView style="@style/AbTeamRole" android:text="FOUNDER" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </LinearLayout>
-
-                <!-- 02 LINEAGE -->
+                <!-- 01 LINEAGE -->
                 <LinearLayout style="@style/AbSectionHead">
                     <TextView style="@style/AbIndex" android:text="02" />
                     <TextView style="@style/AbSectionTitle" android:text="Lineage" />
@@ -294,7 +231,7 @@
 
                 <!-- 03 LEGAL -->
                 <LinearLayout style="@style/AbSectionHead">
-                    <TextView style="@style/AbIndex" android:text="03" />
+                    <TextView style="@style/AbIndex" android:text="02" />
                     <TextView android:id="@+id/about_legal_heading" style="@style/AbSectionTitle" android:text="@string/cs_about_legal_heading" />
                     <View style="@style/AbRule" />
                     <TextView style="@style/AbSectionMeta" android:text="GPL-3.0" />
