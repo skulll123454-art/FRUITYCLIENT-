@@ -95,7 +95,6 @@ public class AboutFragment extends Fragment {
                 if (logo != null) UiMotion.popIn(logo);
 
                 // Staggered cascade: hero → credits → links → legal
-                cascade(view.findViewById(R.id.about_credits_heading), 100);
                 cascade(view.findViewById(R.id.about_pojav_card), 170);
                 cascade(view.findViewById(R.id.about_amethyst_card), 240);
                 cascade(view.findViewById(R.id.about_links_heading), 310);
